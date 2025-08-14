@@ -9,7 +9,7 @@ Inspired by Javad Karami's portfolio and web development projects, this template
 ## Technologies Used
 
 - HTML5
-- CSS (with responsive design)
+- CSS3 (with responsive design)
 - JavaScript
 - Bootstrap (for layout and styling)
 
